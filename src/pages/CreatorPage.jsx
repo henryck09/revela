@@ -185,12 +185,12 @@ export default function CreatorPage() {
 
   function whatsappUrlFor(order) {
     const message = [
-      `Quiero confirmar el pago de mi cápsula *Revela* ${WA_ICONS.gift}`,
+      `Quiero confirmar el pago de mi cápsula *Revela*`,
       ``,
-      `${WA_ICONS.pin} *Pedido:* ${order.order_code}`,
-      `${WA_ICONS.plan} *Plan:* ${planName}`,
+      `*Pedido:* ${order.order_code}`,
+      `*Plan:* ${planName}`,
       ``,
-      `${WA_ICONS.point} *Toca aquí y mira cómo quedó tu pedido:*`,
+      `*Toca aquí y mira cómo quedó tu pedido:*`,
       `${SITE_URL}/vista/${order.order_code}`,
     ].join("\n");
     return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
